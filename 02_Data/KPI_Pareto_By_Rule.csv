@@ -1,0 +1,13 @@
+Phase,RuleID,RuleName,StepID,GateID,Failures
+Baseline,R01,Mandatory Authorization & Eligibility Gate,S2,G1,1495
+Baseline,R02,Document Schema & Modifier Format Mask,S2,G1,1084
+Baseline,R03,Duplicate Transaction & Exception Hold Key,S3,G2,310
+Baseline,R04,"Allowance Cap, High-Value Threshold & Denial Rule",S3,G2,155
+Baseline,R05,Episode Condition & Effective Service-Date Window,S2,G1,110
+Baseline,R06,Multi-Region Routing & Payout Account Lookup,S3,G2,72
+Modelled,R01,Mandatory Authorization & Eligibility Gate,S2,G1,160
+Modelled,R02,Document Schema & Modifier Format Mask,S2,G1,95
+Modelled,R03,Duplicate Transaction & Exception Hold Key,S3,G2,95
+Modelled,R04,"Allowance Cap, High-Value Threshold & Denial Rule",S3,G2,23
+Modelled,R06,Multi-Region Routing & Payout Account Lookup,S3,G2,18
+Modelled,R05,Episode Condition & Effective Service-Date Window,S2,G1,9
