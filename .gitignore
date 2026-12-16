@@ -1,0 +1,23 @@
+# Office temporary lock files
+~$*
+*.tmp
+
+# Jupyter checkpoints & Python cache
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+
+# Heavy local databases & generated outputs (recreated by notebook)
+*.sqlite
+*.sqlite3
+*.accdb
+*.laccdb
+02_Data/raw_transactions.csv
+02_Data/Tx_Clean.csv
+02_Data/Tx_Clean.xlsx
+04_Output/*
+!04_Output/.gitkeep
+
+# OS thumbnails
+Thumbs.db
+.DS_Store
